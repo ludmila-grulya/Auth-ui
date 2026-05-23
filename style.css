@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-color: #211f1f00;
+}
+.login-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 280px;
+  gap: 10px;
+}
+.other-way-login{
+  align-items: center;
+}
+.other-way-login a{
+  color: #000000;
+  text-decoration: none;
+  font-weight: bold;
+}
+h1 {
+  font-size: 24px; 
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+button {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+  background-color: rgb(251, 250, 252);
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+button:hover {
+  background-color: #f1f1f3; /* Приємний світло-сірий колір */
+}
+.logo-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+.email-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #000000;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+.email-input:focus {
+  outline: none;
+  background-color: #f3f4f6
+}
+.action-link {
+  color: #000000;
+  text-decoration: none;
+}
+.action-link:hover {
+  text-decoration: underline;
+}
